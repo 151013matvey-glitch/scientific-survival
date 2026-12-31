@@ -1,0 +1,91 @@
+name: "Bug report / Сообщение об ошибке"
+description: "One Scientific Survival issue per report / Одна проблема Scientific Survival на заявку"
+title: "[Pre-Alpha] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **RU** Пишите по-русски или по-английски. Проверьте открытые заявки. Если мир перестал открываться или пропали вещи, сохраните копию. Не повторяйте сбой в ценном мире.
+        **EN** Write in either language. Search open reports first. If a save fails or items vanish, keep a backup. Do not reproduce on a valued save.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: "Impact / Последствие"
+      options:
+        - "Crash or save will not open / Вылет или мир не открывается"
+        - "Lost or duplicated items / Потеря или дублирование вещей"
+        - "Stuck or unclear progression / Тупик или непонятный шаг"
+        - "Performance / Быстродействие"
+        - "Text, visuals or sound / Текст, графика или звук"
+        - "Other / Другое"
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: "Installed versions / Установленные версии"
+      description: "Mod, Minecraft, NeoForge, Java, client GeckoLib, other mods and packs. Include jar SHA-256 if known. / Мод, Minecraft, NeoForge, Java, GeckoLib клиента, другие моды и пакеты. Если известен, укажите SHA-256 файла."
+      placeholder: |
+        Scientific Survival …
+        Minecraft … / NeoForge … / Java …
+        GeckoLib (client / клиент) …
+        Other mods and packs / Другие моды и пакеты …
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: "Where / Где"
+      options:
+        - "Single player / Одиночная игра"
+        - "LAN / Локальная сеть"
+        - "Dedicated server / Выделенный сервер"
+        - "Before joining a world / До входа в мир"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How to reproduce / Как повторить"
+      description: "New or existing world, mode, player count, research, machine, inputs and actions in order. / Новый или старый мир, режим, число игроков, исследования, машина, материалы и действия по порядку."
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What happened / Что произошло"
+      description: "Include the exact error or confusing text. / Приведите точный текст ошибки или непонятной подсказки."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result / Ожидаемый результат"
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: "Frequency / Частота"
+      options:
+        - "Every time / Всегда"
+        - "Sometimes / Иногда"
+        - "Once or unsafe to repeat / Один раз или опасно повторять"
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: "Performance and display / Производительность и экран"
+      description: "OS, CPU, GPU, RAM and Java heap, FPS, active machine count, resolution, GUI scale and language. / ОС, процессор, видеокарта, ОЗУ и память Java, FPS, число активных машин, разрешение, масштаб интерфейса и язык."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Redacted evidence / Очищенные материалы"
+      description: |
+        Public reports are visible to others. Remove names, paths, addresses, chat, tokens and private data. Attach a relevant excerpt from logs/latest.log or crash-reports/ and screenshots. Label client and server separately. Never upload a save here.
+        Публичные заявки видны другим. Скройте имена, пути, адреса, чат, токены и личные данные. Приложите фрагмент logs/latest.log или crash-reports/ и снимки экрана. Подпишите клиент и сервер отдельно. Не загружайте сюда мир.
+
